@@ -49,8 +49,8 @@ window.STORE_CATALOG = {
       url: 'https://zhengbovoid.github.io/yan-chu-fa-sui/',
       repo: 'https://github.com/zhengbovoid/yan-chu-fa-sui',
       stack: '纯静态 PWA · 离线可用',
-      description: '致敬 Baba Is You 的国风规则解谜游戏。宣纸底纹、墨色活字与朱砂印章：推动「墙是阻」「石是开」「刺是浮」「字是你」等单字块，改写世界规则以破局。内置四章共 16 个经算法验证的手工关卡。',
-      features: ['16关纯逻辑谜题', '活字印章国风视觉', '合成木鱼与五声音效', '支持滑动与无限撤销'],
+      description: '致敬 Baba Is You 的国风规则解谜游戏。宣纸底纹、墨色活字与朱砂印章：推动「墙是阻」「石是开」「刺是浮」「石是字」「字是你」等单字块，改写世界规则以破局。内置初级 / 中级 / 高级共 32 个经求解器验证的手工关卡。',
+      features: ['32关三阶难度', '活字印章国风视觉', '合成木鱼与五声音效', '支持滑动与无限撤销'],
       iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
         <rect width="512" height="512" fill="#F4EDE0"/>
         <rect x="44" y="44" width="424" height="424" rx="68" fill="#B83B2A"/>
