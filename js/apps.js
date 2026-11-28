@@ -40,6 +40,23 @@ window.STORE_CATALOG = {
         <line x1="256" y1="172" x2="256" y2="382" stroke="#C8B698" stroke-width="6"/>
         <path d="M312 142 L344 142 L344 242 L328 224 L312 242 Z" fill="#C44536"/>
       </svg>`
+    },
+    {
+      id: 'yan-chu-fa-sui',
+      name: '言出法随',
+      tagline: '中文活字印章风规则解谜 · 推动文字改写世界法则',
+      category: '逻辑解谜',
+      url: 'https://zhengbovoid.github.io/yan-chu-fa-sui/',
+      repo: 'https://github.com/zhengbovoid/yan-chu-fa-sui',
+      stack: '纯静态 PWA · 离线可用',
+      description: '致敬 Baba Is You 的国风规则解谜游戏。宣纸底纹、墨色活字与朱砂印章：推动「墙是阻」「石是开」「刺是浮」「字是你」等单字块，改写世界规则以破局。内置四章共 16 个经算法验证的手工关卡。',
+      features: ['16关纯逻辑谜题', '活字印章国风视觉', '合成木鱼与五声音效', '支持滑动与无限撤销'],
+      iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+        <rect width="512" height="512" fill="#F4EDE0"/>
+        <rect x="44" y="44" width="424" height="424" rx="68" fill="#B83B2A"/>
+        <rect x="68" y="68" width="376" height="376" rx="48" fill="none" stroke="#FAF4E8" stroke-width="10" stroke-opacity="0.55"/>
+        <text x="256" y="346" text-anchor="middle" font-family="'Songti SC','Noto Serif SC','STSong',serif" font-size="270" font-weight="700" fill="#FAF4E8">律</text>
+      </svg>`
     }
   ],
   upcoming: [
