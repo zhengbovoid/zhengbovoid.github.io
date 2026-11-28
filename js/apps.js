@@ -77,6 +77,28 @@ window.STORE_CATALOG = {
         <rect x="376" y="264" width="44" height="22" rx="11" fill="#FFF8EE"/>
         <path d="M196 188 C196 164 214 156 214 136 M256 178 C256 150 274 142 274 118 M316 188 C316 164 334 156 334 136" stroke="#FFE6C7" stroke-width="16" stroke-linecap="round" fill="none"/>
       </svg>`
+    },
+    {
+      id: 'pocket-piano',
+      name: '指尖钢琴',
+      tagline: '虚拟钢琴 · 10首经典曲谱跟弹 · 一键隐藏乐谱背弹',
+      category: '音乐与创意',
+      url: 'https://zhengbovoid.github.io/pocket-piano/',
+      repo: 'https://github.com/zhengbovoid/pocket-piano',
+      stack: 'Web Audio 合成 · 离线 PWA',
+      description: '零素材实时合成的多音色虚拟钢琴（经典钢琴/电钢琴/八音盒），内置小星星、欢乐颂、茉莉花、卡农、致爱丽丝、月光奏鸣曲等 10 首经典曲谱。支持示范播放、亮键跟弹、以及熟练后一键「隐谱背弹」挑战。',
+      features: ['多音色实时合成', '10首经典曲谱与示范', '跟弹引导与隐谱背弹', '支持触屏与电脑键盘'],
+      iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+        <rect width="512" height="512" fill="#1A1B20"/>
+        <rect x="64" y="120" width="384" height="272" rx="22" fill="#F8F5EE"/>
+        <line x1="160" y1="120" x2="160" y2="392" stroke="#D5CFC4" stroke-width="6"/>
+        <line x1="256" y1="120" x2="256" y2="392" stroke="#D5CFC4" stroke-width="6"/>
+        <line x1="352" y1="120" x2="352" y2="392" stroke="#D5CFC4" stroke-width="6"/>
+        <rect x="130" y="120" width="56" height="168" rx="10" fill="#1E1F24"/>
+        <rect x="228" y="120" width="56" height="168" rx="10" fill="#1E1F24"/>
+        <rect x="326" y="120" width="56" height="168" rx="10" fill="#1E1F24"/>
+        <circle cx="208" cy="340" r="18" fill="#E2B45A"/>
+      </svg>`
     }
   ],
   upcoming: [
