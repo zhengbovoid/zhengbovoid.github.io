@@ -57,6 +57,26 @@ window.STORE_CATALOG = {
         <rect x="68" y="68" width="376" height="376" rx="48" fill="none" stroke="#FAF4E8" stroke-width="10" stroke-opacity="0.55"/>
         <text x="256" y="346" text-anchor="middle" font-family="'Songti SC','Noto Serif SC','STSong',serif" font-size="270" font-weight="700" fill="#FAF4E8">律</text>
       </svg>`
+    },
+    {
+      id: 'kitchen-recipes',
+      name: '烟火食谱',
+      tagline: '374道量化家常菜 · 冰箱食材反查 · 做饭常亮与步骤计时',
+      category: '生活实用',
+      url: 'https://zhengbovoid.github.io/kitchen-recipes/',
+      repo: 'https://github.com/zhengbovoid/kitchen-recipes',
+      stack: '纯静态 PWA · 离线可用',
+      description: '零广告、专为厨房实战打造的离线菜谱本。收录 374 道严格量化的家常菜谱，支持按冰箱现有食材反查、防息屏做饭模式、步骤自动识别倒计时与本地买菜清单。',
+      features: ['374道量化家常菜', '冰箱食材反查推荐', '防息屏与步骤计时器', '买菜清单与私房笔记'],
+      iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+        <defs><linearGradient id="kr-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E05A3E"/><stop offset="100%" stop-color="#B83B24"/></linearGradient></defs>
+        <rect width="512" height="512" fill="url(#kr-bg)"/>
+        <path d="M132 248 H380 V320 C380 374 334 404 256 404 C178 404 132 374 132 320 Z" fill="#FFF8EE"/>
+        <rect x="114" y="226" width="284" height="28" rx="14" fill="#FFF8EE"/>
+        <rect x="92" y="264" width="44" height="22" rx="11" fill="#FFF8EE"/>
+        <rect x="376" y="264" width="44" height="22" rx="11" fill="#FFF8EE"/>
+        <path d="M196 188 C196 164 214 156 214 136 M256 178 C256 150 274 142 274 118 M316 188 C316 164 334 156 334 136" stroke="#FFE6C7" stroke-width="16" stroke-linecap="round" fill="none"/>
+      </svg>`
     }
   ],
   upcoming: [
