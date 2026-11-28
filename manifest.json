@@ -1,0 +1,19 @@
+{
+  "name": "Zhengbo's App Store · 个人应用商店",
+  "short_name": "App Store",
+  "description": "个人 Vibe-coded 网页应用商店：三国杀助手、云端书屋与更多免安装手机小应用。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#111318",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

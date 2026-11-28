@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F5F5F7" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="我的商店" />
+  <meta name="description" content="Zhengbo 的个人应用商店：免安装、打开即用的手机网页应用合集。" />
+  <meta property="og:title" content="Zhengbo's App Store · 个人应用商店" />
+  <meta property="og:description" content="精选自制手机 Web App：三国杀助手、云端书屋等，打开即用。" />
+  <title>Zhengbo's App Store · 个人应用商店</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <!-- Top Glass Bar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="store-badge">
+          <span class="store-dot"></span>
+          <span>zhengbovoid.github.io</span>
+        </div>
+        <div class="topbar-actions">
+          <button id="theme-toggle-btn" class="circle-btn" type="button" aria-label="切换浅色或深色模式" title="切换深浅色">◐</button>
+          <button id="share-store-btn" class="pill-btn" type="button">分享商店</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-kicker">PERSONAL APP STORE</div>
+        <h1>我的应用商店</h1>
+        <p class="hero-subtitle">用 HTML + 云后端打造的轻量手机应用合集。无需下载、不占内存，微信与 Safari 打开即用。</p>
+        <div id="hero-stats" class="hero-stats"></div>
+      </section>
+
+      <!-- Category Filter -->
+      <nav id="category-bar" class="category-bar" aria-label="应用分类"></nav>
+
+      <!-- Live Apps List -->
+      <section aria-labelledby="live-heading">
+        <div class="section-row">
+          <h2 id="live-heading">已上线应用</h2>
+          <span id="live-count" class="section-meta"></span>
+        </div>
+        <div id="apps-grid" class="apps-grid"></div>
+      </section>
+
+      <!-- Upcoming / Lab Ideas -->
+      <section id="lab-section" class="lab-section" aria-labelledby="lab-heading">
+        <div class="section-row">
+          <h2 id="lab-heading">实验室 · 筹备中</h2>
+          <span class="section-meta">灵感孵化中</span>
+        </div>
+        <div id="lab-grid" class="lab-grid"></div>
+      </section>
+
+      <!-- Add to Home Screen Tip -->
+      <section class="tip-banner">
+        <div class="tip-icon" aria-hidden="true">＋</div>
+        <div>
+          <strong>小技巧：像原生 App 一样放进桌面</strong>
+          <p>在 iPhone Safari 打开任意应用，点击底部「分享」→「添加到主屏幕」，即可全屏离线启动。</p>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>Built by <a href="https://github.com/zhengbovoid" target="_blank" rel="noopener">@zhengbovoid</a></span>
+        <span>·</span>
+        <span>Hosted on GitHub Pages</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./js/apps.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
